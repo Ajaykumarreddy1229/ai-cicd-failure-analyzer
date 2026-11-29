@@ -1,0 +1,9 @@
+node_modules/
+app/node_modules/
+.trivycache/
+logs/
+ai-report/
+.env
+*.pem
+*.key
+.DS_Store
