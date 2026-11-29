@@ -225,4 +225,3 @@ The project demonstrates how local AI can be integrated into CI/CD pipelines to 
 
 ---
 
-**Project Name:** AI-Powered CI/CD Failure Analysis Pipeline on Kubernetes
